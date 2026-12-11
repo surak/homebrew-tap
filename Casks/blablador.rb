@@ -1,6 +1,6 @@
 cask "blablador" do
-  version "3.21.0"
-  sha256 "e7d4b0de530e7a03eb155ce1d2137ccc41e659cbf5e439073026d4a64b8d555b"
+  version "3.21.1"
+  sha256 "69d15109a3c7c5dc24e8d180fa197653d420ff19f8ae3cec55c1ae2b13bdb449"
 
   url "https://github.com/surak/blablador-ios/releases/download/v#{version}/Blablador-#{version}-macOS.zip"
   name "Blablador"
