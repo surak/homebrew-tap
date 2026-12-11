@@ -1,6 +1,6 @@
 cask "blablador" do
-  version "3.21.4"
-  sha256 "774aecac5e248b71f1d6f073a6b9a433765f4e575df0aa97e272bde0a79ea307"
+  version "3.21.6"
+  sha256 "c4803a2917665479c2bcee2faf2e0c88d27075374c8211cd9270085a1b4181aa"
 
   url "https://github.com/surak/blablador-ios/releases/download/v#{version}/Blablador-#{version}-macOS.zip"
   name "Blablador"
@@ -17,6 +17,7 @@ cask "blablador" do
 
   app "Blablador.app"
   binary "#{appdir}/Blablador.app/Contents/Resources/bla"
+  binary "#{appdir}/Blablador.app/Contents/Resources/blablador-rust-gui"
 
   # The app is not notarized yet; without this, Gatekeeper blocks the first launch.
   postflight_steps do
